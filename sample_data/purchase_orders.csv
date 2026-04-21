@@ -1,0 +1,4 @@
+po_id,item_id,quantity,due_date
+PO-2001,RM-TUBE,30,2026-05-05
+PO-2002,RM-WHEEL,40,2026-05-06
+PO-2003,RM-BOLT,300,2026-05-04

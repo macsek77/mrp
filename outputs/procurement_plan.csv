@@ -1,0 +1,4 @@
+item_id,recommended_qty,required_on_day,order_release_day,lead_time_days,estimated_cost,reason
+RM-DECK,10.0,0,-5,5,350.0,Net shortage from MRP
+RM-HANDLE,10.0,0,-5,5,120.0,Net shortage from MRP
+RM-WHEEL,30.0,0,-3,3,660.0,Net shortage from MRP

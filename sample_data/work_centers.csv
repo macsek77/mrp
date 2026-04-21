@@ -1,0 +1,4 @@
+work_center_id,machine_hours_per_day,labor_hours_per_day,machine_hour_cost,labor_hour_cost
+WCCUT,16,12,18,14
+WCASM,20,18,22,16
+WCQC,10,10,12,15

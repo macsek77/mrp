@@ -1,0 +1,4 @@
+order_id,item_id,quantity,due_date,priority
+SO-1001,FG-BIKE,20,2026-05-10,2
+SO-1002,FG-SCOOTER,15,2026-05-12,1
+SO-1003,FG-BIKE,10,2026-05-15,3

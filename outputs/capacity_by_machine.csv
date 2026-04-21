@@ -1,0 +1,6 @@
+work_center_id,machine_id,machine_hours,labor_hours,operation_count
+WCASM,MC-ASM-01,11.5,9.0,2
+WCASM,MC-ASM-02,4.9,3.75,1
+WCCUT,MC-CUT-01,8.0,4.5,2
+WCCUT,MC-CUT-02,3.5,1.7999999999999998,1
+WCQC,MC-QC-01,4.8,5.1,3

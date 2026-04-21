@@ -1,0 +1,6 @@
+item_id,gross_demand,available_supply,net_shortage,exception_type
+RM-BOLT,240.0,430.0,0.0,OK
+RM-DECK,15.0,8.0,7.0,SHORTAGE
+RM-HANDLE,15.0,6.0,9.0,SHORTAGE
+RM-TUBE,30.0,50.0,0.0,OK
+RM-WHEEL,90.0,65.0,25.0,SHORTAGE
