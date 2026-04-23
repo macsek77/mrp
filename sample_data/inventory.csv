@@ -1,6 +1,6 @@
-item_id,on_hand,safety_stock,reorder_qty,lot_size,lead_time_days,unit_cost
-RM-TUBE,25,5,20,10,4,8.5
-RM-WHEEL,30,5,20,10,3,22.0
-RM-BOLT,150,20,100,50,2,0.15
-RM-DECK,10,2,10,5,5,35.0
-RM-HANDLE,8,2,10,5,5,12.0
+item_id,on_hand,safety_stock
+RM-TUBE,25,5
+RM-WHEEL,30,5
+RM-BOLT,150,20
+RM-DECK,10,2
+RM-HANDLE,8,2

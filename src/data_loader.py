@@ -8,6 +8,7 @@ from typing import Callable, Iterable, TypeVar
 import pandas as pd
 
 from .data_models import (
+    Item,
     BOMItem,
     InventoryItem,
     PurchaseOrder,
@@ -58,6 +59,11 @@ def load_purchase_orders(path: str | Path) -> list[PurchaseOrder]:
 def load_inventory(path: str | Path) -> list[InventoryItem]:
     df = _read(Path(path))
     return _to_records(df, InventoryItem, str(path))
+
+
+def load_items(path: str | Path) -> list[Item]:
+    df = _read(Path(path))
+    return _to_records(df, Item, str(path))
 
 
 def load_bom(path: str | Path) -> list[BOMItem]:

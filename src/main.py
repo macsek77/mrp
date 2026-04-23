@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .data_loader import (
+    load_items,
     load_bom,
     load_inventory,
     load_purchase_orders,
@@ -29,6 +30,7 @@ class PipelineConfig:
     sales_orders_file: str
     purchase_orders_file: str
     inventory_file: str
+    items_file: str
     bom_file: str
     routing_file: str
     work_centers_file: str
@@ -40,6 +42,7 @@ def run_pipeline(config: PipelineConfig) -> dict[str, str]:
     sales_orders = load_sales_orders(config.sales_orders_file)
     purchase_orders = load_purchase_orders(config.purchase_orders_file)
     inventory = load_inventory(config.inventory_file)
+    items = load_items(config.items_file)
     bom = load_bom(config.bom_file)
     routing = load_routing(config.routing_file)
     work_centers = load_work_centers(config.work_centers_file)
@@ -48,7 +51,7 @@ def run_pipeline(config: PipelineConfig) -> dict[str, str]:
     schedule = schedule_orders(
         sales_orders, routing, work_centers, engine=config.scheduler_engine
     )
-    procurement = build_procurement_recommendations(requirements, inventory)
+    procurement = build_procurement_recommendations(requirements, items)
 
     out_dir = Path(config.output_dir)
     generated = {
