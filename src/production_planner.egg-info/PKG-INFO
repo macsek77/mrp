@@ -5,3 +5,4 @@ Summary: Python based production and procurement planning
 Requires-Python: >=3.10
 Requires-Dist: pandas
 Requires-Dist: ortools
+Requires-Dist: streamlit

@@ -27,9 +27,14 @@ class InventoryItem:
     item_id: str
     on_hand: float
     safety_stock: float = 0.0
-    reorder_qty: float = 0.0
+
+
+@dataclass(frozen=True)
+class Item:
+    item_id: str
+    min_purchase_qty: float = 0.0
+    procurement_lead_time_days: int = 0
     lot_size: float = 1.0
-    lead_time_days: int = 0
     unit_cost: float = 0.0
 
 

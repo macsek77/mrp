@@ -1,0 +1,6 @@
+item_id,min_purchase_qty,procurement_lead_time_days,lot_size,unit_cost
+RM-TUBE,20,4,10,8.5
+RM-WHEEL,20,3,10,22.0
+RM-BOLT,100,2,50,0.15
+RM-DECK,10,5,5,35.0
+RM-HANDLE,10,5,5,12.0

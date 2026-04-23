@@ -34,9 +34,17 @@ def test_run_pipeline_end_to_end(tmp_path: Path):
                 "item_id": "RM1",
                 "on_hand": 2,
                 "safety_stock": 0,
-                "reorder_qty": 0,
-                "lot_size": 1,
-                "lead_time_days": 5,
+            }
+        ],
+    )
+    items = _write_csv(
+        tmp_path / "items.csv",
+        [
+            {
+                "item_id": "RM1",
+                "min_purchase_qty": 10,
+                "procurement_lead_time_days": 5,
+                "lot_size": 5,
                 "unit_cost": 10,
             }
         ],
@@ -78,6 +86,7 @@ def test_run_pipeline_end_to_end(tmp_path: Path):
             sales_orders_file=sales,
             purchase_orders_file=purchase,
             inventory_file=inventory,
+            items_file=items,
             bom_file=bom,
             routing_file=routing,
             work_centers_file=work_centers,
